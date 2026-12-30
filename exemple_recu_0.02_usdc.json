@@ -1,0 +1,23 @@
+{
+  "chain_id": 8453,
+  "tx_hash": "0x22f0fadb2ed20b9f4ff45478570fdd6ac0defca5b3f173d0fcb62c11e807ed5e",
+  "log_index": 22,
+  "block_number": 76907635,
+  "block_hash": "0x64745096962f2b08fca621ae8189810534352f76688073d886b0743a28ebe832",
+  "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+  "from": "0xa1d1c0cf717402ff3651aa4873ccf96410b01978",
+  "to": "0xd8239cc447f197e7508827944b04ef12af27c278",
+  "amount_atomic": 20000,
+  "amount": "0.020000",
+  "authorization": {
+    "scheme": "eip-3009",
+    "authorizer": "0xa1d1c0cf717402ff3651aa4873ccf96410b01978",
+    "nonce": "0x5c3a55c8bf1463ea44a62a68324c6307a3730e883a3c8cc4450c7dda093485d8",
+    "authorization_used_log_index": 21,
+    "valid_after": 0,
+    "valid_before": 1798572021,
+    "calldata_selector": "0xcf092995"
+  },
+  "tx_from": "0xb2bd29925cbbcea7628279c91945ca5b98bf371b",
+  "tx_to": "0xca11bde05977b3631167028862be2a173976ca11"
+}
